@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Varela+Round&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Varela Round", sans-serif;
+}
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: rgb(54, 45, 101);
+}
+section{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    gap: 5px;
+}
+.element{
+    width: 80px;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+    background-color: rgb(110, 92, 198);
+    border: none;
+    border-radius: 5px;
+    color:rgb(255, 136, 227);
+}
+.element.alt{    
+    color:rgb(136, 247, 255);
+}
+.element.win{
+    background-color:rgb(253, 255, 136);
+    font-weight: 900;
+}
+.element.lose{
+    color: rgb(151, 151, 151);
+}
+h1{
+    justify-content: center;
+    font-size: 2.5rem;
+    color: azure;
+}
+#resetBtn{
+    width: 100%;
+    height: 40px;
+    color: rgb(40, 40, 40);
+    font: inherit;
+    border: none;
+    border-radius: 5px;
+    margin: 10px;
+}
+#boardsContainer{
+    display: flex;
+}
+#board_id{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    gap: 10px;
+}
+#board_id_win{
+    position: absolute;
+    display: grid;
+    grid-template-columns: auto auto auto;
+    gap: 10px;
+}
